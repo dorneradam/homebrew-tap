@@ -1,6 +1,6 @@
 cask "lumiere-finder" do
-  version "1.2-b4"
-  sha256 "0518431c46fab04e9155b5f28cd3c9217de2aa4e9ce46abf3d68b2368b90b794"
+  version "1.3-b1"
+  sha256 "cdd6169f9b8950eee37cff4e58984848fee245607b0dcdce43fcf6f6e8c6c019"
 
   url "https://lumierefinder.app/get/LumiereFinder-#{version}.zip"
   name "Lumiere Finder"
