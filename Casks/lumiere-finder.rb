@@ -1,8 +1,9 @@
 cask "lumiere-finder" do
   version "1.3-b1"
-  sha256 "cdd6169f9b8950eee37cff4e58984848fee245607b0dcdce43fcf6f6e8c6c019"
+  sha256 "bbdf60fbd7506a8857dd5ea92b33dba6790f36f775a561f529592c9eed2720f3"
 
-  url "https://lumierefinder.app/get/LumiereFinder-#{version}.zip"
+  url "https://github.com/dorneradam/lumiere-finder-releases/releases/download/v#{version}/LumiereFinder-#{version}.dmg",
+      verified: "github.com/dorneradam/lumiere-finder-releases/"
   name "Lumiere Finder"
   desc "Dual-panel file manager (Apple silicon build)"
   homepage "https://lumierefinder.app/"
