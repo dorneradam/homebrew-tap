@@ -1,6 +1,6 @@
 cask "lumiere-finder" do
-  version "1.3-b1"
-  sha256 "bbdf60fbd7506a8857dd5ea92b33dba6790f36f775a561f529592c9eed2720f3"
+  version "1.3-b2"
+  sha256 "4807005b4176859820c097f46483ede7983c86a6c07b0f1b4dbf498ce2f35601"
 
   url "https://github.com/dorneradam/lumiere-finder-releases/releases/download/v#{version}/LumiereFinder-#{version}.dmg"
   name "Lumiere Finder"
